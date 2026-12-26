@@ -1,0 +1,13 @@
+FREE WINDOWS-ONLY BUILD USING GITHUB ACTIONS
+
+1. Create or sign into an account at https://github.com
+2. Create a new repository. Public repositories have free standard macOS runners; private repositories use your account's included minutes.
+3. On Windows, extract this ZIP. Open the EdgesCustomApp folder.
+4. Upload the CONTENTS of EdgesCustomApp to the repository, preserving the .github/workflows/build-ipa.yml path. GitHub's web uploader may hide dotfolders in some file selectors; drag the folder contents or use GitHub Desktop if necessary.
+5. In GitHub, open the Actions tab and select 'Build unsigned IPA'.
+6. Click 'Run workflow', then the green 'Run workflow' button.
+7. After the run succeeds, click the run, scroll to Artifacts, and download 'EdgesCustomApp-unsigned-ipa'.
+8. Extract the downloaded artifact ZIP to get EdgesCustomApp-unsigned.ipa.
+9. Upload the IPA to Signulous and sign/install it there.
+
+The IPA is not prebuilt. GitHub Actions must compile it first. If the workflow fails, inspect its build log. Do not upload signing certificates to a public repository.
